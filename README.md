@@ -10,7 +10,7 @@ Este repositório constitui a base de uma trilha progressiva de estudos em Java 
 * **Sem IDEs:** Todo o desenvolvimento é realizado em editores de texto simples (como Bloco de Notas, Notepad++ ou editor de terminal), estimulando a atenção à sintaxe, à leitura de mensagens de erro do compilador e ao raciocínio lógico.
 * **Execução no Console:** O aluno compila, executa e inspeciona seus programas diretamente no prompt de comando/terminal, compreendendo o papel real do JDK, do JRE e da JVM.
 * **Rigor Bibliográfico:** A fundamentação teórica segue as normas da Associação Brasileira de Normas Técnicas (ABNT), com indicação de autoria, ano e página das obras de referência.
-* **Ilustrações:** Os fluxogramas, diagramas de memória e esquemas arquiteturais estão hospedados no repositório complementar [`java-01-logica-programacao-ilustracoes`](../java-01-logica-programacao-ilustracoes).
+* **Ilustrações:** Os fluxogramas, diagramas de memória e esquemas arquiteturais estão hospedados no repositório complementar.
 
 ---
 
